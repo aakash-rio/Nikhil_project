@@ -1,0 +1,6 @@
+{
+  "name": "Nichekala",
+  "description": "AI-powered CRM and workflow management platform for freelancers and small teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
